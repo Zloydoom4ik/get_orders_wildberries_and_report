@@ -1,0 +1,21 @@
+# Python
+venv/
+myenv/
+myvenv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+
+
+.env
+.env.local
+*.secrets
+
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*.log
