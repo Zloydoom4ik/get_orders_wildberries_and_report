@@ -13,7 +13,7 @@ WB_ORDERS_URL = "https://statistics-api.wildberries.ru/api/v1/supplier/orders"
 TELEGRAM_API_BASE = "https://api.telegram.org"
 
 CSV_FILENAME = "orders.csv"
-TOP_N = 5  # сколько артикулов показывать в топе
+TOP_N = 3  # сколько артикулов показывать в топе
 
 
 def validate() -> None:
